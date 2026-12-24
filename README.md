@@ -42,7 +42,7 @@ This project presents an interactive Excel dashboard designed to analyse Superst
 
 ## Dashboard Preview
 
-![Superstore Sales Dashboard](images/Dashboard_Preview.jpg)
+![Superstore Sales Dashboard](Dashboard_Preview.jpg.jpg)
 
 ## Key Insights
 
