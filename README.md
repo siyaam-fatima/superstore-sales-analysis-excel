@@ -42,8 +42,7 @@ This project presents an interactive Excel dashboard designed to analyse Superst
 
 ## Dashboard Preview
 
-![Superstore Sales Dashboard](Dashboard_Preview.jpg.jpg)
-
+![Superstore Sales Dashboard](images/Dashboard_Preview.jpg)
 ## Key Insights
 
 - Standard Class contributes 58% of total sales.
