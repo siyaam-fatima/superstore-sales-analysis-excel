@@ -42,8 +42,7 @@ This project presents an interactive Excel dashboard designed to analyse Superst
 
 ## Dashboard Preview
 
-![Superstore Sales Dashboard](images/Dashboard_Preview.jpg)
-## Key Insights
+![Superstore Sales Dashboard](images/Dashboard_Preview.jpg.jpg)
 
 - Standard Class contributes 58% of total sales.
 - The West region records the highest transaction count.
